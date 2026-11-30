@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Kırcalı Yapı;;;;
+FN:Kırcalı Yapı
+ORG:KRC TASARIM YAPI SAN. VE TİC. LTD. ŞTİ.
+EMAIL;TYPE=WORK:kircali@kircaliyapi.com
+URL:https://www.kircaliyapi.com
+ADR;TYPE=WORK:;;Muhittin Mah. Çetin Emeç Bulvarı No:12;Çorlu;Tekirdağ;;Türkiye
+ADR;TYPE=WORK:;;Cumhuriyet Mah. Ali Osman Çelebi Bulvarı No:97;Çorlu;Tekirdağ;;Türkiye
+TEL;TYPE=CELL,VOICE:+905319368124
+END:VCARD
